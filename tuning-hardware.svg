@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 430" role="img" aria-labelledby="title description">
+  <title id="title">Riot Rose ECU tuning hardware</title>
+  <desc id="description">A retro-styled ECU module, turbocharger, boost gauge, and wiring harness in a baby-pink and charcoal palette.</desc>
+  <circle cx="240" cy="220" r="187" fill="#f4bfd0"/>
+  <circle cx="240" cy="220" r="163" fill="#ffebf0" stroke="#191514" stroke-width="5"/>
+  <path d="M88 273c55-72 118-94 201-63 25 9 43 23 62 42" fill="none" stroke="#191514" stroke-linecap="round" stroke-width="8"/>
+  <path d="M88 273c55-72 118-94 201-63 25 9 43 23 62 42" fill="none" stroke="#f4bfd0" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="337" cy="119" r="68" fill="#f6ecd9" stroke="#191514" stroke-width="8"/>
+  <circle cx="337" cy="119" r="54" fill="#f4bfd0" stroke="#191514" stroke-width="4"/>
+  <path d="M337 119l28-28m-28 28-32-14m32 14-9 35m9-35 31 17m-31-17-3-37" fill="none" stroke="#191514" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="337" cy="119" r="8" fill="#191514"/>
+  <path d="M301 159a50 50 0 0 0 71-1" fill="none" stroke="#191514" stroke-linecap="round" stroke-width="4"/>
+  <text x="337" y="185" text-anchor="middle" fill="#191514" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">BOOST</text>
+  <rect x="57" y="203" width="211" height="139" rx="13" fill="#292526" stroke="#191514" stroke-width="8"/>
+  <path d="M72 218h181m-181 14h181m-181 14h181m-181 14h181" fill="none" stroke="#f4bfd0" stroke-linecap="round" stroke-width="5"/>
+  <rect x="98" y="277" width="128" height="47" rx="5" fill="#f6ecd9" stroke="#191514" stroke-width="5"/>
+  <rect x="130" y="287" width="62" height="27" rx="3" fill="#f4bfd0" stroke="#191514" stroke-width="4"/>
+  <path d="M147 293l-8 9h11l-4 9 17-13h-11l5-5z" fill="#191514"/>
+  <circle cx="78" cy="223" r="4" fill="#f6ecd9"/>
+  <circle cx="248" cy="223" r="4" fill="#f6ecd9"/>
+  <circle cx="78" cy="322" r="4" fill="#f6ecd9"/>
+  <circle cx="248" cy="322" r="4" fill="#f6ecd9"/>
+  <circle cx="338" cy="286" r="79" fill="#292526" stroke="#191514" stroke-width="8"/>
+  <circle cx="338" cy="286" r="54" fill="#f6ecd9" stroke="#f4bfd0" stroke-width="8"/>
+  <circle cx="338" cy="286" r="20" fill="#292526" stroke="#191514" stroke-width="5"/>
+  <path d="M338 266c22 2 31 16 34 31-12-3-18 2-22 13-5-13-17-18-32-15 4-17 10-25 20-29zm0 40c-2 22-16 31-31 34 3-12-2-18-13-22 13-5 18-17 15-32 17 4 25 10 29 20zm-40-20c-22-2-31-16-34-31 12 3 18-2 22-13 5 13 17 18 32 15-4 17-10 25-20 29z" fill="#d9a8b7" stroke="#191514" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M275 362h126m-111 13h96" fill="none" stroke="#191514" stroke-linecap="round" stroke-width="7"/>
+  <path d="M55 160l8 17 18 2-14 12 4 18-16-10-16 10 4-18-14-12 18-2zm348 14 6 12 13 2-10 9 3 13-12-7-11 7 3-13-10-9 13-2z" fill="#f4bfd0" stroke="#191514" stroke-linejoin="round" stroke-width="4"/>
+</svg>

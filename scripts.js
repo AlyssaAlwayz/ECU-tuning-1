@@ -32,7 +32,7 @@ if (contactForm && formStatus) {
     }
 
     const formData = new FormData(contactForm);
-    const subject = `Soundline Tuning inquiry from ${formData.get("name")}`;
+    const subject = `Riot Rose ECU Tuning inquiry from ${formData.get("name")}`;
     const message = [
       `Name: ${formData.get("name")}`,
       `Email: ${formData.get("email")}`,
